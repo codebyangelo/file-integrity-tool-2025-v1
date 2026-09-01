@@ -1,5 +1,7 @@
 # file-integrity-tool-2025-v1
 
+[![CI: Python Test](https://github.com/codebyangelo/file-integrity-tool-2025-v1/actions/workflows/test.yml/badge.svg)](https://github.com/codebyangelo/file-integrity-tool-2025-v1/actions/workflows/test.yml)
+
 A robust and secure Python script designed to verify file integrity. It automates the process of locating a specified file, generating a secure cryptographic hash, and storing that information in a timestamped, traceable metadata file.
 
 ## ✨ Features
